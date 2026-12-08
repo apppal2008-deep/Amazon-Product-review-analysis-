@@ -1,0 +1,6 @@
+{
+  "name": "Remix Amazon Product Review Sentiment Analysis",
+  "description": "Interactive machine learning workbench for cleaning, vectorizing, training, and evaluating product review sentiment classification models with Scikit-learn and Google Colab export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
